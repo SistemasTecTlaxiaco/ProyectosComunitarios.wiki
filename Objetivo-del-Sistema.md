@@ -10,7 +10,7 @@
 |Estabilidad  | Alta | 
 |Comentarios  | Ninguno | 
 
-| OBJ-03  |Generar la Modificaciones de la información |
+| OBJ-03  |Generar la Modificaciones de la información del proyecto |
 | ------------- | ------------- |
 |Descripción | El sistema le permitirá al usuario realizar modificaciones de datos como el nombre del proyecto con su respectiva descripción siempre y cuando los miembros estén de acuerdo. | 
 |Estabilidad  | Alta | 
