@@ -10,8 +10,8 @@
 |Estabilidad  | Alta | 
 |Comentarios  | Ninguno | 
 
-| OBJ-03  |Generar la Modificaciones de la información del proyecto |
+| OBJ-03  |Generar  el historial  de los colaboradores |
 | ------------- | ------------- |
-|Descripción | El sistema le permitirá al usuario realizar modificaciones de datos como el nombre del proyecto con su respectiva descripció. | 
+|Descripción | Generar  el historial de las persona que hayan  aportado a cada proyecto,   | 
 |Estabilidad  | Alta | 
 |Comentarios  | Ninguno | 
