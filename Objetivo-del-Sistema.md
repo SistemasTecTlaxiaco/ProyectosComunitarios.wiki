@@ -12,6 +12,12 @@
 
 | OBJ-03  |Generar  el historial  de los colaboradores |
 | ------------- | ------------- |
-|Descripción | Generar  el historial de las persona que hayan  aportado a cada proyecto,   | 
+|Descripción | Generar  el historial de las persona que hayan  aportado a cada proyecto | 
+|Estabilidad  | Alta | 
+|Comentarios  | Ninguno | 
+
+| OBJ-04 |Generar  el historial de transacciones  |
+| ------------- | ------------- |
+|Descripción |Genera un historial de las transacciones , incluyendo ingresos, gastos y transferencias.  | 
 |Estabilidad  | Alta | 
 |Comentarios  | Ninguno | 
