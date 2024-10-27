@@ -3,9 +3,6 @@
 
 | **RI-01**                  | **Información del Proyecto**                             |
 |-----------------------------|--------------------------------------------|
-| **Versión**                 | 1.0 (27/10/2024)                          |
-| **Autores**                 | Gestión de proyectos                       |
-| **Fuentes**                 | Documentación del sistema (Nuestra Organización) |
 | **Objetivos Asociados**      | OBJ–01 Gestionar la información de cada proyecto |
 | **Requisitos Asociados**     | RF–01 Registro de proyecto                 |
 |                             | RF–02 Modificación de proyecto             |
@@ -31,9 +28,6 @@
 
 | **RI-02**                  | **Información del Usuario**                             |
 |-----------------------------|--------------------------------------------|
-| **Versión**                 | 1.0 (27/10/2024)                          |
-| **Autores**                 | Información del usuario                    |
-| **Fuentes**                 | Documentación del sistema (Nuestra Organización) |
 | **Objetivos Asociados**      | OBJ–02 Gestionar la información del usuario |
 | **Requisitos Asociados**     | RF–01 Registrarse                          |
 |                             | RF–02 Modificación datos del usuario       |
@@ -55,9 +49,6 @@
 
 | **RI-03**                  | **Colaboradores de Proyectos**                             |
 |-----------------------------|--------------------------------------------|
-| **Versión**                 | 1.0 (27/10/2024)                          |
-| **Autores**                 | Colaboradores de proyectos                 |
-| **Fuentes**                 | Documentación del sistema (Nuestra Organización) |
 | **Objetivos Asociados**      | OBJ–03 Generar el historial de los colaboradores |
 | **Requisitos Asociados**     | RF–01 Registro de colaboradores             |
 |                             | RF–02 Visualización de historial de aportes |
@@ -79,10 +70,6 @@
 
 | **RI-04**                  | **Transacciones**                             |
 |-----------------------------|--------------------------------------------|
-| **RI–ID**                   | RI–04                                      |
-| **Versión**                 | 1.0 (27/10/2024)                          |
-| **Autores**                 | Transacciones                              |
-| **Fuentes**                 | Documentación del sistema (Nuestra Organización) |
 | **Objetivos Asociados**      | OBJ–04 Generar el historial de transacciones |
 | **Requisitos Asociados**     | RF–01 Registro de transacciones            |
 |                             | RF–02 Visualización de historial de transacciones |
