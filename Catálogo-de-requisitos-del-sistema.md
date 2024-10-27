@@ -1,1 +1,1 @@
-Requisitos de almacenamiento de información
+Información
