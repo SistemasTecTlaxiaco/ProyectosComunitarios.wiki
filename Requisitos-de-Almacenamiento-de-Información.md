@@ -29,9 +29,9 @@
 | **RI-02**                  | **Información del Usuario**                             |
 |-----------------------------|--------------------------------------------|
 | **Objetivos Asociados**      | OBJ–02 Gestionar la información del usuario |
-| **Requisitos Asociados**     | RF–01 Registrarse                          |
-|                             | RF–02 Modificación datos del usuario       |
-|                             | RF–03 Eliminar datos del usuario           |
+| **Requisitos Asociados**     | RF–05 Registrarse                          |
+|                             | RF–06 Modificación datos del usuario       |
+|                             | RF–07 Eliminar datos del usuario           |
 | **Descripción**              | El sistema permitirá que el usuario pueda registrarse, así como modificar sus datos o eliminar completamente los datos del usuario del sistema. |
 | **Datos específicos**        | - Nombre completo                          |
 |                             | - Dirección                                |
