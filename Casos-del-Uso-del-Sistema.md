@@ -154,4 +154,43 @@
 | **Estabilidad**               | Alta                                                                                                                            |
 | **Comentarios**               | Ninguno.                                                                                                                       |
 
+| **RF-08**                     | Registro de Colaboradores                                                                                                     |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Objetivos asociados**        | OBJ–03 Gestionar la información de los colaboradores                                                                           |
+| **Requisitos asociados**       | RI–03 Información de colaboradores                                                                                             |
+| **Descripción**               | El sistema deberá comportarse tal como se describe en el siguiente caso de uso cuando un usuario desee registrar un colaborador. |
+| **Precondición**              | El usuario debe estar autenticado en el sistema y tener permisos para registrar colaboradores.                                  |
+| **Paso 1**                    | El usuario solicita al sistema comenzar el proceso de registro de un nuevo colaborador.                                        |
+| **Paso 2**                    | El sistema solicita los siguientes datos del colaborador: nombre, rol, fecha de inicio y contacto.                             |
+| **Paso 3**                    | El usuario proporciona los datos requeridos.                                                                                  |
+| **Paso 4**                    | El sistema verifica que la información es válida.                                                                             |
+| **Paso 5**                    | Si los datos son válidos, el sistema almacena la información y genera un identificador para el nuevo colaborador.              |
+| **Paso 6**                    | El sistema imprime un mensaje de éxito y proporciona al usuario el ID del colaborador registrado.                               |
+| **Postcondición**             | El nuevo colaborador queda registrado en el sistema y está disponible para su gestión.                                          |
+| **Excepciones**               | Si la información es incorrecta, el sistema muestra un mensaje de error y permite al usuario corregir los datos.               |
+|                               | Si el usuario decide cancelar la operación, el sistema cancela el registro y no realiza cambios.                                |
+| **Paso rendimiento**          | 4 segundos (en promedio).                                                                                                      |
+| **Frecuencia esperada**       | 3 veces por hora                                                                                                               |
+| **Estabilidad**               | Alta                                                                                                                            |
+| **Comentarios**               | Ninguno.                                                                                                                       |
+
+---
+
+| **RF-09**                     | Visualización de Historial de Aportes                                                                                          |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Objetivos asociados**        | OBJ–04 Generar el historial de aportes                                                                                         |
+| **Requisitos asociados**       | RI–04 Información sobre aportes                                                                                                 |
+| **Descripción**               | El sistema deberá comportarse tal como se describe en el siguiente caso de uso cuando un usuario desee visualizar su historial de aportes. |
+| **Precondición**              | El usuario debe estar autenticado en el sistema y tener permisos para visualizar su historial de aportes.                     |
+| **Paso 1**                    | El usuario solicita al sistema comenzar el proceso de visualización de su historial de aportes.                                 |
+| **Paso 2**                    | El sistema recupera el historial de aportes del usuario y lo muestra en pantalla.                                              |
+| **Paso 3**                    | El usuario revisa su historial de aportes.                                                                                      |
+| **Postcondición**             | El usuario visualiza correctamente su historial de aportes.                                                                     |
+| **Excepciones**               | Si no hay aportes registrados, el sistema muestra un mensaje informando que no hay datos disponibles.                          |
+|                               | Si el usuario decide cancelar la operación, el sistema regresa a la pantalla anterior sin realizar cambios.                     |
+| **Paso rendimiento**          | 3 segundos (en promedio).                                                                                                      |
+| **Frecuencia esperada**       | 5 veces por hora                                                                                                               |
+| **Estabilidad**               | Alta                                                                                                                            |
+| **Comentarios**               | Ninguno.                                                                                                                       |
+
 
