@@ -193,4 +193,44 @@
 | **Estabilidad**               | Alta                                                                                                                            |
 | **Comentarios**               | Ninguno.                                                                                                                       |
 
+| **RF-10**                     | Registro de Transacciones                                                                                                       |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Objetivos asociados**        | OBJ–04 Generar el historial de transacciones                                                                                   |
+| **Requisitos asociados**       | RI–04 Información sobre transacciones                                                                                          |
+| **Descripción**               | El sistema deberá comportarse tal como se describe en el siguiente caso de uso cuando un usuario desee registrar una transacción. |
+| **Precondición**              | El usuario debe estar autenticado en el sistema y tener permisos para realizar transacciones.                                   |
+| **Paso 1**                    | El usuario solicita al sistema comenzar el proceso de registro de una nueva transacción.                                        |
+| **Paso 2**                    | El sistema solicita los siguientes datos de la transacción: tipo (ingreso/gasto), monto, fecha y descripción.                   |
+| **Paso 3**                    | El usuario proporciona los datos requeridos.                                                                                    |
+| **Paso 4**                    | El sistema verifica que la información es válida (ej. monto positivo, fecha válida).                                           |
+| **Paso 5**                    | Si los datos son válidos, el sistema almacena la información y genera un identificador para la transacción.                    |
+| **Paso 6**                    | El sistema imprime un mensaje de éxito y proporciona al usuario el ID de la transacción registrada.                             |
+| **Paso 7**                    | El usuario recibe una notificación de que la transacción ha sido registrada exitosamente.                                        |
+| **Postcondición**             | La transacción queda registrada en el sistema y está disponible en el historial del usuario.                                    |
+| **Excepciones**               | Si el monto es negativo, el sistema muestra un mensaje de error y permite al usuario corregir los datos.                        |
+|                               | Si el usuario decide cancelar la operación, el sistema cancela el registro y no realiza cambios.                                |
+| **Paso rendimiento**          | 5 segundos (en promedio).                                                                                                      |
+| **Frecuencia esperada**       | 10 veces por mes                                                                                                              |
+| **Estabilidad**               | Alta                                                                                                                            |
+| **Comentarios**               | Ninguno.                                                                                                                       |
+
+---
+
+| **RF-11**                     | Visualización de Historial de Transacciones                                                                                     |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Objetivos asociados**        | OBJ–04 Generar el historial de transacciones                                                                                   |
+| **Requisitos asociados**       | RI–04 Información sobre transacciones                                                                                          |
+| **Descripción**               | El sistema deberá comportarse tal como se describe en el siguiente caso de uso cuando un usuario desee visualizar su historial de transacciones. |
+| **Precondición**              | El usuario debe estar autenticado en el sistema y tener permisos para visualizar su historial de transacciones.                 |
+| **Paso 1**                    | El usuario solicita al sistema comenzar el proceso de visualización de su historial de transacciones.                           |
+| **Paso 2**                    | El sistema recupera el historial de transacciones del usuario y lo muestra en pantalla.                                         |
+| **Paso 3**                    | El usuario revisa su historial de transacciones.                                                                                |
+| **Postcondición**             | El usuario visualiza correctamente su historial de transacciones.                                                               |
+| **Excepciones**               | Si no hay transacciones registradas, el sistema muestra un mensaje informando que no hay datos disponibles.                      |
+|                               | Si el usuario decide cancelar la operación, el sistema regresa a la pantalla anterior sin realizar cambios.                      |
+| **Paso rendimiento**          | 3 segundos (en promedio).                                                                                                      |
+| **Frecuencia esperada**       | 5 veces por hora                                                                                                               |
+| **Estabilidad**               | Alta                                                                                                                            |
+| **Comentarios**               | Ninguno.                                                                                                                       |
+
 
