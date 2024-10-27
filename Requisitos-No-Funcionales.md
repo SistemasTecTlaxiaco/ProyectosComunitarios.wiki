@@ -20,7 +20,7 @@
 | **RNF-02**                  | **Seguridad del Sistema**                             |
 |-----------------------------|--------------------------------------------|
 | **Objetivos Asociados**      | OBJ–02 Gestionar la información del usuario |
-| **Requisitos Asociados**     | RF–01 Registrarse                          |
+| **Requisitos Asociados**     | RF–05 Registro de usuario                         |
 | **Descripción**              | El sistema deberá implementar autenticación y autorización de usuarios para proteger la información. |
 | **Importancia**              | Alta                                       |
 | **Urgencia**                 | Alta                                       |
@@ -35,7 +35,7 @@
 | **RNF-03**                  | **Mantenimiento del Sistema**                             |
 |-----------------------------|--------------------------------------------|
 | **Objetivos Asociados**      | OBJ–04 Generar el historial de transacciones |
-| **Requisitos Asociados**     | RF–01 Registro de transacciones            |
+| **Requisitos Asociados**     | RF–10 Registro de transacciones            |
 | **Descripción**              | El sistema deberá ser fácil de mantener y actualizar, con una estructura clara. |
 | **Importancia**              | Alta                                       |
 | **Urgencia**                 | Baja                                       |
@@ -50,7 +50,7 @@
 | **FNF-04**                  | **Uso del Sistema**                             |
 |-----------------------------|--------------------------------------------|
 | **Objetivos Asociados**      | OBJ–02 Gestionar la información del usuario |
-| **Requisitos Asociados**     | RF–01 Registrarse                          |
+| **Requisitos Asociados**     | RF–05 Registrarse                          |
 | **Descripción**              | El sistema deberá ser intuitivo y fácil de usar para los usuarios finales. |
 | **Importancia**              | Alta                                       |
 | **Urgencia**                 | Media                                      |
@@ -65,7 +65,7 @@
 | **RNF-05**                  | **Compatibilidad del Sistema**                             |
 |-----------------------------|--------------------------------------------|
 | **Objetivos Asociados**      | OBJ–03 Generar el historial de los colaboradores |
-| **Requisitos Asociados**     | RF–01 Registro de colaboradores             |
+| **Requisitos Asociados**     | RF–08 Registro de colaboradores             |
 | **Descripción**              | El sistema deberá ser compatible con los principales navegadores web y dispositivos móviles. |
 | **Importancia**              | Media                                      |
 | **Urgencia**                 | Baja                                       |
