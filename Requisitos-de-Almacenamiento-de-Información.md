@@ -50,8 +50,8 @@
 | **RI-03**                  | **Colaboradores de Proyectos**                             |
 |-----------------------------|--------------------------------------------|
 | **Objetivos Asociados**      | OBJ–03 Generar el historial de los colaboradores |
-| **Requisitos Asociados**     | RF–01 Registro de colaboradores             |
-|                             | RF–02 Visualización de historial de aportes |
+| **Requisitos Asociados**     | RF–08 Registro de colaboradores             |
+|                             | RF–09 Visualización de historial de aportes |
 | **Descripción**              | El sistema permitirá visualizar la información de aquellas personas que realicen un aporte al proyecto, así como el monto que han aportado. |
 | **Datos específicos**        | - Nombre del colaborador                   |
 |                             | - Monto que ha aportado                   |
