@@ -113,3 +113,45 @@
 
 ---
 
+| **RF-06**                     | Modificación de Datos del Usuario                                                                                               |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Objetivos asociados**        | OBJ–02 Gestionar la Información del Usuario                                                                                     |
+| **Requisitos asociados**       | RI–02 Información del Usuario                                                                                                    |
+| **Descripción**               | El sistema deberá comportarse tal como se describe en el siguiente caso de uso cuando un usuario desee modificar sus datos.   |
+| **Precondición**              | El usuario debe estar autenticado en el sistema y tener permisos para modificar sus datos.                                      |
+| **Paso 1**                    | El usuario solicita al sistema comenzar el proceso de modificación de sus datos.                                                |
+| **Paso 2**                    | El sistema solicita los datos que desea modificar.                                                                              |
+| **Paso 3**                    | El usuario proporciona los nuevos datos requeridos.                                                                            |
+| **Paso 4**                    | El sistema verifica que la información es válida (ej. formato de correo electrónico).                                          |
+| **Paso 5**                    | Si los datos son válidos, el sistema actualiza la información del usuario.                                                     |
+| **Paso 6**                    | El sistema imprime un mensaje de éxito confirmando la modificación.                                                            |
+| **Postcondición**             | Los datos del usuario quedan actualizados en el sistema.                                                                        |
+| **Excepciones**               | Si los datos son incorrectos, el sistema muestra un mensaje de error y permite al usuario corregir la información.              |
+|                               | Si el usuario decide cancelar la operación, el sistema cancela la modificación y no realiza cambios.                           |
+| **Paso rendimiento**          | 4 segundos (en promedio).                                                                                                      |
+| **Frecuencia esperada**       | 5 veces por hora                                                                                                               |
+| **Estabilidad**               | Alta                                                                                                                            |
+| **Comentarios**               | Ninguno.                                                                                                                       |
+
+---
+
+| **RF-07**                     | Eliminar Datos del Usuario                                                                                                     |
+|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Objetivos asociados**        | OBJ–02 Gestionar la Información del Usuario                                                                                     |
+| **Requisitos asociados**       | RI–02 Información del Usuario                                                                                                    |
+| **Descripción**               | El sistema deberá comportarse tal como se describe en el siguiente caso de uso cuando un usuario desee eliminar su cuenta.    |
+| **Precondición**              | El usuario debe estar autenticado en el sistema y tener permisos para eliminar su cuenta.                                      |
+| **Paso 1**                    | El usuario solicita al sistema comenzar el proceso de eliminación de su cuenta.                                                |
+| **Paso 2**                    | El sistema solicita confirmación para proceder con la eliminación.                                                             |
+| **Paso 3**                    | El usuario confirma la eliminación de su cuenta.                                                                               |
+| **Paso 4**                    | El sistema verifica que el usuario existe.                                                                                     |
+| **Paso 5**                    | Si el usuario existe, el sistema elimina los datos y muestra un mensaje de éxito.                                             |
+| **Postcondición**             | La cuenta del usuario queda eliminada del sistema.                                                                             |
+| **Excepciones**               | Si el usuario no existe, el sistema muestra un mensaje de error.                                                               |
+|                               | Si el usuario decide cancelar la operación, el sistema cancela la eliminación y no realiza cambios.                           |
+| **Paso rendimiento**          | 3 segundos (en promedio).                                                                                                      |
+| **Frecuencia esperada**       | 2 veces por hora                                                                                                               |
+| **Estabilidad**               | Alta                                                                                                                            |
+| **Comentarios**               | Ninguno.                                                                                                                       |
+
+
