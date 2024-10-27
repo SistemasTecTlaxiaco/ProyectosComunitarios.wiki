@@ -71,8 +71,8 @@
 | **RI-04**                  | **Transacciones**                             |
 |-----------------------------|--------------------------------------------|
 | **Objetivos Asociados**      | OBJ–04 Generar el historial de transacciones |
-| **Requisitos Asociados**     | RF–01 Registro de transacciones            |
-|                             | RF–02 Visualización de historial de transacciones |
+| **Requisitos Asociados**     | RF–10 Registro de transacciones            |
+|                             | RF–11 Visualización de historial de transacciones |
 | **Descripción**              | Genera un historial de las transacciones, incluyendo ingresos, gastos y transferencias. |
 | **Datos específicos**        | - Nombre del proyecto                      |
 |                             | - Monto                                    |
